@@ -2,7 +2,7 @@
 
 The static placeholder website for [gotactic.today](https://gotactic.today).
 
-Smarter and better. ✨
+Think Smarter Today and Be better Tomorrow. ✨
 
 ## What's here
 
